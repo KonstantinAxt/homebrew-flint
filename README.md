@@ -1,6 +1,6 @@
 # homebrew-flint
 
-Homebrew tap for [flint](https://github.com/KonstantinAxt/notes/tree/main/packages/flint) — a P2P encrypted shell pipe. Connect to a remote terminal from anywhere, no SSH server needed.
+Homebrew tap for [flint](https://github.com/KonstantinAxt/flint) — a P2P encrypted shell pipe. Connect to a remote terminal from anywhere, no SSH server needed.
 
 ## Install
 
