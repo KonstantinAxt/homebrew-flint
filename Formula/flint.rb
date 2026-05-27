@@ -7,22 +7,22 @@ class Flint < Formula
   on_macos do
     on_arm do
       url "https://github.com/KonstantinAxt/flint/releases/download/v0.1.0/flint-aarch64-apple-darwin.tar.gz"
-      sha256 "a1e73076f95236103f1c17607747119e6276cf8699a24b87d1bfc7ac80117c87"
+      sha256 "e7e1a3f0a82a2f488d3e9bd53c164d907e347a076cd9b7dc9402f74403c11e87"
     end
     on_intel do
       url "https://github.com/KonstantinAxt/flint/releases/download/v0.1.0/flint-x86_64-apple-darwin.tar.gz"
-      sha256 "7bb08eafe38368e9dc31004b306d323fbda863bc07df205c5a4e24fd9eb7021d"
+      sha256 "40359ed0c4bbf78488bfcda3e23268dbe220c418723829b5f1fa26a145a8a0d3"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/KonstantinAxt/flint/releases/download/v0.1.0/flint-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "028a16ce00a15e45a0f4a31e5b915c058c828175d93717efa544a49cf9d9d84d"
+      sha256 "302b422aa75b8118b804646f241aee8fc678ef23c7b8569636ab3e04bdf8a0c7"
     end
     on_intel do
       url "https://github.com/KonstantinAxt/flint/releases/download/v0.1.0/flint-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "33d95929bbb9668b82f3597dc6209fdd7c45a5ce2f0df41b270cd3eacbe6274b"
+      sha256 "ac336415ef03f1d9325778a4a74d9a211fa727b8a1d2185d9cc6ad20237d0c41"
     end
   end
 
